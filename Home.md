@@ -6,7 +6,7 @@ Team Hypertext Assassin is made by 3 group members, 2 of us will take responsibi
 
 _**Coordinator Role**_
 1. Victor Too Hau An, P2622897
-2.
+2. Pierrick Njiki, P2611172
 * analyzing, modeling, designing the system, and assigning new issues to a developer
 * create Diagrams (Entity Relationship Diagram, Use Case Diagram, Class Diagram, User Interface Diagram)
 * create a test plan 
