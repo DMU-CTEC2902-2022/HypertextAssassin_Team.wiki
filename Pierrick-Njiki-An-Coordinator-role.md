@@ -6,8 +6,10 @@ Take responsibility of the test from attributes from diagrams done by my teammat
 Keep the code as tidy as possible by put some comments to make it understable.
 Make sure that the system is functioning well and the classes are the same with the diagrams, test and system.
 
-Week 23:
+Week 21:
 We have done our first meeting with the team, gave the roles to each members.
+Week 23:
+We started with GitHub and shared our username and started update our wiki
 Week 24:
 Started the test for each classes Module, Staff and Course.
 Week 25:
