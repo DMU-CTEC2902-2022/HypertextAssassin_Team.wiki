@@ -1,0 +1,24 @@
+# Our Wiki
+
+# Team R&D
+## Diagrams:
+* [Class Diagram](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Documentations-and-Diagrams#class-diagram) <br>
+* [Use Case Diagram](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Documentations-and-Diagrams#use-case-diagram) <br>
+* [User Interface Diagram](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Documentations-and-Diagrams#user-interface-diagram) <br>
+* [Entity Relationship Diagram](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Documentations-and-Diagrams#entity-relationship-diagram) <br>
+
+## Testing and Planning
+* [Staff Testing](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/TestStaff#test-methods) <br>
+* [Couse Testing](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Test-Module#course-testing) <br>
+* [Module Testing]() Not Linked Yet.<br>
+
+# Individual R&D
+## Wikis of Developers
+* [Syed]() Not Linked Yet.<br>
+* [Umar](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Umar's-Wiki#developer-role) <br>
+## Wikis of System Analysts
+* [Victor](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Victor-Too-Hau-An---Coordinator-role) <br>
+* [Pierrick](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Pierrick-Njiki-An-Coordinator-role) <br>
+
+[Glossary]() Not Linked Yet.<br>
+[Team Protocols]() Not Linked Yet.<br>
