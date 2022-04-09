@@ -12,7 +12,7 @@
 * [Couse Testing](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Test-Module#course-testing) <br>
 * [Module Testing]() Not Linked Yet.<br>
 
-# Individual R&D
+# Individual R&D (Wikis)
 * [Syed]() Not Linked Yet.<br>
 * [Umar](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Umar's-Wiki#developer-role) <br>
 * [Victor](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Victor-Too-Hau-An---Coordinator-role) <br>
