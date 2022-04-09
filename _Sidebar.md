@@ -13,10 +13,8 @@
 * [Module Testing]() Not Linked Yet.<br>
 
 # Individual R&D
-## Wikis of Developers
 * [Syed]() Not Linked Yet.<br>
 * [Umar](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Umar's-Wiki#developer-role) <br>
-## Wikis of System Analysts
 * [Victor](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Victor-Too-Hau-An---Coordinator-role) <br>
 * [Pierrick](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Pierrick-Njiki-An-Coordinator-role) <br>
 
