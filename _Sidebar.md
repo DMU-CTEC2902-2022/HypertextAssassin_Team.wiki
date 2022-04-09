@@ -13,10 +13,10 @@
 * [Module Testing]() Not Linked Yet.<br>
 
 # Individual R&D (Wikis)
-* [Syed]() Not Linked Yet.<br>
-* [Umar](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Umar's-Wiki) <br>
-* [Victor](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Victor-Too-Hau-An---Coordinator-role) <br>
-* [Pierrick](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Pierrick-Njiki-An-Coordinator-role) <br>
+1.  [Syed]() Not Linked Yet.<br>
+2.  [Umar](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Umar's-Wiki) <br>
+3.  [Victor](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Victor-Too-Hau-An---Coordinator-role) <br>
+4.  [Pierrick](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Pierrick-Njiki-An-Coordinator-role) <br>
 
 [Glossary]() Not Linked Yet.<br>
 [Team Protocols]() Not Linked Yet.<br>
