@@ -10,3 +10,11 @@
 # Data Flow Diagram
 ![Screenshot 2022-03-20 113606](https://user-images.githubusercontent.com/98583920/159160709-41e9b6ea-cf55-490f-8f77-87ee8e629156.png)
 
+# User Interface Diagram
+## Register Page
+![Screenshot 2022-04-14 132538](https://user-images.githubusercontent.com/98583920/163390182-4fea28f1-6a96-46c4-ac14-b4376bda97c1.png)
+
+## Login Page
+![Screenshot 2022-04-14 132510](https://user-images.githubusercontent.com/98583920/163390218-e3dfd7f6-5e6d-4d54-bbe5-6740d49c1422.png)
+
+
