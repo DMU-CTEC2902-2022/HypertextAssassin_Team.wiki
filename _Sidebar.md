@@ -19,4 +19,4 @@
 * [Pierrick](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Pierrick-Njiki-An-Coordinator-role) <br>
 
 [Glossary]() Not Linked Yet.<br>
-[Team Protocols]() Not Linked Yet.<br>
+[Team Protocols](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Team-Protocols)<br>
