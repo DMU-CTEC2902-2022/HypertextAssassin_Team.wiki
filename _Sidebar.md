@@ -18,5 +18,5 @@
 * [Victor](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Victor-Too-Hau-An---Coordinator-role) <br>
 * [Pierrick](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Pierrick-Njiki-An-Coordinator-role) <br>
 
-[Glossary]() Not Linked Yet.<br>
+[Glossary](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Glossary)<br>
 [Team Protocols](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Team-Protocols)<br>
