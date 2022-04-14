@@ -7,6 +7,6 @@
 # Class Diagram
 ![Screenshot 2022-03-20 113731](https://user-images.githubusercontent.com/98583920/159160647-1c49b059-0d0f-4fea-b72f-7e62646246ba.png)
 
-# User Interface Diagram
+# Data Flow Diagram
 ![Screenshot 2022-03-20 113606](https://user-images.githubusercontent.com/98583920/159160709-41e9b6ea-cf55-490f-8f77-87ee8e629156.png)
 
