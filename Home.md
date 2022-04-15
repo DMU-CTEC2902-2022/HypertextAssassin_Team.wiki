@@ -15,9 +15,10 @@ _**Coordinator Role**_
 
 _**Developer Role**_
 1. Umar, P2630030
-* resolving the issue for the project
-* improve some of the code by pushing some modifications
-* make sure the interface and the classes are following the design created by Coordinator Role
+* resolving the issue for the project.
+* improve some of the code by pushing some modifications.
+*  Developed classes with an understandable interface to the rest of the system.
+* make sure the interface and the classes are following the design created by Coordinator Role.
 
 _**Developer /Coordinator Role**_
 1. Syed, P2652259
@@ -31,5 +32,4 @@ _**Developer /Coordinator Role**_
 *  Inspecting issues in the system.
 *  Modifies wikis to make it look presentable.
 *  Maintain logical flow (Comments etc) || [Easily readable code].
-*  Developed classes with an understandable interface to the rest of the system.
 *  Develop tests for everything, and those parts of the system with data dependencies have had those dependencies broken with mock objects.
