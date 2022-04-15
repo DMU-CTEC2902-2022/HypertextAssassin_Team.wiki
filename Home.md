@@ -26,8 +26,8 @@ _**Developer /Coordinator Role**_
 *  Add new functions.
 *  Planning of website.
 *  Maintaining releases.
-*  Maintenance of website.
 *  Plan new functionalities.
+*  Maintenance of website.
 *  Inspecting issues in the system.
 *  Modifies wikis to make it look presentable.
 *  Maintain logical flow (Comments etc) || [Easily readable code].
