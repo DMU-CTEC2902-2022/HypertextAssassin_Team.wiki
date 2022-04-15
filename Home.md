@@ -2,7 +2,8 @@
 The goal of the project is to create a web application for a college named The Information and Technology College. The application will allow the users to check the information of the college and all the course available. A student will be able to select one of the courses and the application will display the information about the course and the modules in the course. When the student clicked a link that is connected with the module details, they can check the module code, module title, module description, module content, and the staff member associated with the module. Lastly, students can register for the course they are interested in by inserting their personal info.
 
 # **Team member**
-Team Hypertext Assassin is made by 3 group members, 2 of us will take responsibility for the system analyst and coordinator role, 1 will be the developer role.
+Team Hypertext Assassin is made by 4 group members
+
 
 _**Coordinator Role**_
 1. Victor Too Hau An, P2622897
@@ -17,3 +18,18 @@ _**Developer Role**_
 * resolving the issue for the project
 * improve some of the code by pushing some modifications
 * make sure the interface and the classes are following the design created by Coordinator Role
+
+_**Developer /Coordinator Role**_
+1. Syed, P2652259
+
+*  Handle issues.
+*  Add new functions.
+*  Planning of website.
+*  Maintaining releases.
+*  Maintenance of website.
+*  Plan new functionalities.
+*  Inspecting issues in the system.
+*  Modifies wikis to make it look presentable.
+*  Maintain logical flow (Comments etc) || [Easily readable code].
+*  Developed classes with an understandable interface to the rest of the system.
+*  Develop tests for everything, and those parts of the system with data dependencies have had those dependencies broken with mock objects.
