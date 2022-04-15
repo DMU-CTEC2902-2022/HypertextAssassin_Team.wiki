@@ -1,4 +1,4 @@
-# Our Wiki [(Home)](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki)
+# Our Wiki [(Team Wiki)](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki)
 
 
 
