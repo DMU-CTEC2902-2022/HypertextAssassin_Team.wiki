@@ -1,13 +1,14 @@
-# Name
-**Victor Too Hau An, P2622897**
-# Role
+# Victor Too Hau An, P2622897
+##  Role
 **Coordinator Role/ Systems Analyst**
-# List of Task
+## List of Task
 * Take responsibility for all the diagrams (Entity-Relationship Diagram, Use Case Diagram, User Interface Diagram, Class Diagram)
 * Keep the code as tidy as possible
 * Make sure that the system is functioning well and the classes are the same with the diagrams
 * Understanding the code and suggest some extra functions or improvements
-# Weekly Progress:
+## Weekly Progress:
 * Week 23- I started to do the Entity-Relationship and Use Case Diagram
 * Week 24- Updated the wiki home page and my wiki page, I have also finished the Class Diagram by this week
 * Week 25- Finished the User Interface Diagram 
+## My contribution to the project
+✅ [ab7168f](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Home/ab7168f0c17c56bf15523f6e20012c7222c18037 "My contribution on home page") <br> ✅ [e0e6d16](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Home/e0e6d16518b32fc7bb33174089a08e793c8a6a3a "My contribution on home page")  <br> ✅ [e315030](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Documentations-and-Diagrams/e315030d8b38a8dd8bd7d1012aaffdefe9b41f13 "My contribution on planning diagrams")  <br> ✅ [19996c8](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Documentations-and-Diagrams/19996c8d0d6553923ed2fc14effe24b2de8c48ec "My contribution on planning diagrams") <br> ✅ [043b9be](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Victor-Too-Hau-An---Coordinator-role/043b9be4875d6049f9283a24b35d907162769595 "My contribution on my wiki")  <br> ✅ [c7774a2](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Victor-Too-Hau-An---Coordinator-role/c7774a2d73756a8435a5c5f73be88ed9ae1f46a1 "My contribution on my wiki")  <br> ✅ [58b0eae](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Victor-Too-Hau-An---Coordinator-role/58b0eae433404b4cefafb9760174684e95d28b76 "My contribution on my wiki")  <br> ✅ [2ce5a8f](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Victor-Too-Hau-An---Coordinator-role/2ce5a8fee02df9d43efe90d106907364a1a7aefc "My contribution on my wiki")  <br> ✅ [62678f4](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Victor-Too-Hau-An---Coordinator-role/62678f49e44630a57b8fb1c8658fa844c121fa79) <br> ✅ [d359fe9](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Victor-Too-Hau-An---Coordinator-role/d359fe90659079b26527345d5f759899e6c3f8ea  "My contribution on my wiki")  <br> ✅ [9732d6b](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/wiki/Victor-Too-Hau-An---Coordinator-role/9732d6b60849b576a7ba1ab1bd03fec4c8a706c5 "My contribution on my wiki")
