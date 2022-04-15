@@ -1,7 +1,8 @@
 Hello <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30">  this is Syed (P2652259).
 ---
 # Role
-I'm working on a web application for a college. This website should provide information about the college as well as all of the offered courses, with the option for users to choose one of them. When a user chooses a course, the website should display information about the course as well as the modules inside it. A user should be able to click on a link from here that will lead them to another page containing information about each module (Module code, Module title, Module description, and Module contents), as well as the staff member that is affiliated with the module. I'd also like to give the user the option of registering for one of the offered courses by entering their information. Finally, on each page, I'd like to be able to post various advertisements.
+I worked both as a Developer and System Analyst due to team change.
+I'm working on a web application for a college. This website should provide information about the college as well as all of the offered courses, with the option for users to choose one of them. When a user chooses a course, the website should display information about the course as well as the modules inside it. A user should be able to click on a link from here that will lead them to another page containing information about each module (Module code, Module title, Module description, and Module contents) and the staff member affiliated with the module. I'd also like to give the user the option of registering for one of the offered courses by entering their information. Finally, on each page, I'd like to be able to post various advertisements.
 
 
 
@@ -18,6 +19,14 @@ I'm working on a web application for a college. This website should provide info
 - [x] Maintain logical flow (Comments etc) || [Easily readable code]. <br>
 - [x] Develop tests for everything, and those parts of the system with data dependencies have had those dependencies broken with mock objects. <br>
 
+# Duties Achieved as a System Analyst
+- [x] Planning of website. <br>
+- [x] Maintaining releases <br>
+- [x] Plan new functionalities <br>
+- [x] Inspecting issues in the system <br>
+- [x] Modifies wikis to make it look presentable <br>
+
+
 # Recorded Weekly Progress
 | **Week No**        | **Accomplished**           | 
 | ------------- |:-------------:|
@@ -27,12 +36,12 @@ I'm working on a web application for a college. This website should provide info
 | Week 21      | Analysed and planned the overall structure of the MVC College Project.|
 | Week 22      | Meeting with System Analysts to understand their point of view on the system. |
 | Week 23      | Proper reconstruction of the system to define proper initial stage goals about the system.|
-| Week 24      | Proper modification and enhancement of the system to define proper initial stage goals about the system.|
-| Week 25      | Proper modification and enhancement of the system to define proper initial stage goals about the system.|
-| Week 26      | Proper modification and enhancement of the system to define proper initial stage goals about the system.|
-| Week 27      | Proper modification and enhancement of the system to define proper initial stage goals about the system.|
-| Week 28      | Proper modification and enhancement of the system to define proper initial stage goals about the system.|
-| Week 29      | Proper modification and enhancement of the system to define proper initial stage goals about the system.|
+| Week 24      | Proper modification and enhancement of the system to define proper initial stage goals for the system.|
+| Week 25      | Proper modification and enhancement of the system to define proper initial stage goals for the system.|
+| Week 26      | Proper modification and enhancement of the system to define proper initial stage goals for the system.|
+| Week 27      | Proper modification and enhancement of the system to define proper initial stage goals for the system.|
+| Week 28      | Proper modification and enhancement of the system to define proper initial stage goals for the system.|
+| Week 29      | Proper modification and enhancement of the system to define proper initial stage goals for the system.|
 | Week 30      | Giving the final touch to the system|
 
 
