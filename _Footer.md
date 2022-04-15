@@ -8,7 +8,7 @@
    - [Victor](https://github.com/VictorTooHauAn) - P2622897 <br>
 
 `System Analyst`
-   - [Pierrick](https://github.com/Riick91) - P2611172 System Analyst<br>
+   - [Pierrick](https://github.com/Riick91) - P2611172 <br>
 
 `Developer/System Analyst`
-   - [Syed](https://github.com/No3Mc) - p2652259  <br>
+   - [Syed](https://github.com/No3Mc) - P2652259  <br>
