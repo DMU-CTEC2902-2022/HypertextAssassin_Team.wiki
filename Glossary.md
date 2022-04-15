@@ -1,8 +1,8 @@
 # Glossary
 
-## CollegeProjectMVC
+## [CollegeProjectMVC](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC)
 
-- App_Data
+- [App_Data](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC/App_Data)
    - CollegeProjectMVC.Models.RegCourseDB.mdf
 
    - CollegeProjectMVC.Models.RegCourseDB_log.ldf
@@ -12,7 +12,7 @@
    - aspnet-CollegeProjectMVC-202204101034204.mdf
 
    - aspnet-CollegeProjectMVC-20220410103420_log.ldf
-- App_Start
+- [App_Start](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC/App_Start)
    - BundleConfig.cs
 
    - FilterConfig.cs
@@ -22,7 +22,7 @@
    - RouteConfig.cs
 
    - Startup.Auth.cs
-- Content
+- [Content](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC/Content)
    - Site.css
 
    - bootstrap-theme.css
@@ -40,7 +40,7 @@
    - bootstrap.min.css
 
    - bootstrap.min.css.map
-- Controllers
+- [Controllers](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC/Controllers)
    - AccountController.cs
 
    - ComputerScienceController.cs
@@ -59,7 +59,7 @@
 
    - TestController.cs
 
-- Models
+- [Models](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC/Models)
    - AccountViewModels.cs
 
    - ComputerScience.cs
@@ -77,7 +77,7 @@
    - RegCourseDB.cs
 
    - SoftwareEngineering.cs
-- Properties
+- [Properties](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC/Properties)
    - AssemblyInfo.cs
 
    - Resources.Designer.cs
@@ -93,7 +93,7 @@
    - serviceDependencies.local.json
 
    - serviceDependencies.local.json.user
-- Scripts
+- [Scripts](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC/Scripts)
    - bootstrap.js
 
    - bootstrap.min.js
@@ -125,12 +125,12 @@
    - jquery.validate.unobtrusive.min.js
 
    - modernizr-2.8.3.js
-- Views
+- [Views](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC/Views)
    - Account
 
    - ComputerScience
 
-Course
+[Course](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC/Course)
 
    - CyberSecurity
 
@@ -147,7 +147,7 @@ Course
    - Web.config
 
    - _ViewStart.cshtml
-- bin
+- [bin](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC/bin)
    - roslyn
 
    - Antlr3.Runtime.dll
@@ -257,7 +257,7 @@ Course
    - System.Web.WebPages.xml
 
    - WebGrease.dll
-- fonts
+- [fonts](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC/fonts)
    - glyphicons-halflings-regular.eot
 
    - glyphicons-halflings-regular.svg
@@ -267,11 +267,11 @@ Course
    - glyphicons-halflings-regular.woff
 
    - glyphicons-halflings-regular.woff2
-- obj
+- [obj](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC/obj)
    - Debug
 
    - Release
-- packages
+- [packages](https://github.com/DMU-CTEC2902-2022/HypertextAssassin_Team/tree/main/Project/CollegeProjectMVC/packages)
    - Antlr.3.5.0.2
 
    - EntityFramework.6.1.3
