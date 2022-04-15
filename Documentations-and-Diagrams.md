@@ -17,4 +17,16 @@
 ## Login Page
 ![Screenshot 2022-04-14 132510](https://user-images.githubusercontent.com/98583920/163390218-e3dfd7f6-5e6d-4d54-bbe5-6740d49c1422.png)
 
+## Home Page
+![image](https://user-images.githubusercontent.com/98024565/163580850-61337e81-fbb4-4121-bc4e-c2c99ba1fa6d.png)
+
+## Courses Page
+![image](https://user-images.githubusercontent.com/98024565/163580862-662d681f-ac5e-4875-98fd-4107c52b534e.png)
+
+## Contact Page
+![image](https://user-images.githubusercontent.com/98024565/163580877-b82df6e0-3d01-437e-80ea-1d6f64331bfa.png)
+
+## About Page
+![image](https://user-images.githubusercontent.com/98024565/163580884-f5cc6b4d-9dbb-4cc2-b2dc-8bdde9677e9e.png)
+
 
