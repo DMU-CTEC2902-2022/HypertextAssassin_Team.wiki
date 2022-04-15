@@ -11,9 +11,20 @@ We have done our first meeting with the team, gave the roles to each members.
 * Week 23:
 We started with GitHub and shared our username and started update our wiki
 * Week 24:
-Started the test for each classes Module, Staff and Course.
+Started the test plan for the system, attributes and code.
 * Week 25:
 Finished all the test but some improvement might be done.
+* Week 26: 
+Doing some table and  diagrams and also keep the project information in GitHub neat and tidy
+* Week 27: 
+Almost Finished the tables and diagrams and also keep the project information in GitHub neat and tidy
+* Week 28: 
+Making sure the developers are following the documentation and also keep the project information in GitHub neat and tidy
+* Week 29: 
+Keeping the project information in GitHub neat and tidy
+* Week 30: 
+Giving the final touch to the system
+
 
 ## Achieved as a System Analyst:
 - analyzing, modeling, designing the system, and assigning new issues to a developer
